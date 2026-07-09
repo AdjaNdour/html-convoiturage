@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tableau de bord — DK Convoiturage</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <aside class="sidebar">
+    <div class="sidebar-brand brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M5 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm14 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM5 17l1.5-6.5A2 2 0 0 1 8.4 9h7.2a2 2 0 0 1 1.9 1.5L19 17M5 17V13h14v4"/></svg>
+      </span>
+      DK Convoiturage
+    </div>
+    <a href="dashboard.html" class="side-link is-active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+      <span>Dashboard</span>
+    </a>
+    <a href="publier-trajet.html" class="side-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+      <span>Enregistrer un trajet</span>
+    </a>
+  </aside>
+
+  <div class="dash-main">
+
+    <div class="dash-topbar">
+      <div>
+        <p class="eyebrow" style="margin-bottom:2px;">Bon retour</p>
+        <h1 class="page-title" style="font-size:22px;">Tableau de bord</h1>
+      </div>
+      <div class="dash-user">
+        <div>
+          <div class="driver-name" style="text-align:right;">Amadou Tall</div>
+          <div class="driver-role" style="text-align:right;">Conducteur vérifié</div>
+        </div>
+        <div class="avatar" style="background:#2454FF;">AT</div>
+      </div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-icon blue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M5 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm14 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM5 17l1.5-6.5A2 2 0 0 1 8.4 9h7.2a2 2 0 0 1 1.9 1.5L19 17M5 17V13h14v4"/></svg>
+        </div>
+        <div class="stat-label">Trajets effectués</div>
+        <div class="stat-value">142</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon green">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
+        </div>
+        <div class="stat-label">Gains totaux</div>
+        <div class="stat-value">85 000 FCFA</div>
+        <div class="stat-paid">Payé le 01/08</div>
+      </div>
+
+      <div class="stat-cta">
+        <a href="publier-trajet.html" class="btn btn-green btn-lg" style="width:100%;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+          Proposer un trajet
+        </a>
+      </div>
+    </div>
+
+    <section>
+      <div class="section-head">
+        <h3>Prochains trajets prévus</h3>
+        <a href="#" class="link-more">Voir tout</a>
+      </div>
+
+      <div class="trip-row">
+        <div class="trip-time">09:00</div>
+        <div class="route" style="max-width:260px;">
+          <div class="route-line">
+            <span class="route-point"></span>
+            <span class="route-track"></span>
+            <span class="route-point end"></span>
+          </div>
+          <div class="route-cities">
+            <span class="route-city" style="font-size:12.5px;">Diamalaye</span>
+            <span class="route-city" style="font-size:12.5px;">Mermoz</span>
+          </div>
+        </div>
+        <div class="mini-meta">
+          <span class="label">Places disponibles</span>
+          <span class="value">03 restants</span>
+        </div>
+        <div class="mini-meta">
+          <span class="label">Véhicule</span>
+          <span class="value">Toyota Sonata</span>
+        </div>
+        <div class="price-block" style="align-items:flex-end;">
+          <div class="price" style="font-size:14px;">1000 FCFA</div>
+          <div class="price-unit">par place</div>
+        </div>
+      </div>
+
+      <div class="trip-row">
+        <div class="trip-time">11:00</div>
+        <div class="route" style="max-width:260px;">
+          <div class="route-line">
+            <span class="route-point"></span>
+            <span class="route-track"></span>
+            <span class="route-point end"></span>
+          </div>
+          <div class="route-cities">
+            <span class="route-city" style="font-size:12.5px;">Mermoz</span>
+            <span class="route-city" style="font-size:12.5px;">Diamalaye</span>
+          </div>
+        </div>
+        <div class="mini-meta">
+          <span class="label">Places disponibles</span>
+          <span class="value">04 restants</span>
+        </div>
+        <div class="mini-meta">
+          <span class="label">Véhicule</span>
+          <span class="value">Toyota Sonata</span>
+        </div>
+        <div class="price-block" style="align-items:flex-end;">
+          <div class="price" style="font-size:14px;">1000 FCFA</div>
+          <div class="price-unit">par place</div>
+        </div>
+      </div>
+
+      <div class="trip-row">
+        <div class="trip-time">13:00</div>
+        <div class="route" style="max-width:260px;">
+          <div class="route-line">
+            <span class="route-point"></span>
+            <span class="route-track"></span>
+            <span class="route-point end"></span>
+          </div>
+          <div class="route-cities">
+            <span class="route-city" style="font-size:12.5px;">Diamalaye</span>
+            <span class="route-city" style="font-size:12.5px;">Mermoz</span>
+          </div>
+        </div>
+        <div class="mini-meta">
+          <span class="label">Places disponibles</span>
+          <span class="value">01 restant</span>
+        </div>
+        <div class="mini-meta">
+          <span class="label">Véhicule</span>
+          <span class="value">Toyota Sonata</span>
+        </div>
+        <div class="price-block" style="align-items:flex-end;">
+          <div class="price" style="font-size:14px;">1000 FCFA</div>
+          <div class="price-unit">par place</div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>
