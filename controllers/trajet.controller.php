@@ -3,8 +3,8 @@
 $action = $_GET['action'];
 
 switch ($action) {
-    case 'listerTrajet':
-        listerTrajet();
+    case 'listerTrajets':
+        listerTrajets();
         break;
     case 'creerTrajet':
         creerTrajet();
@@ -22,20 +22,21 @@ switch ($action) {
         break;
 }
 
-function listerTrajet() {
-    require_once(dirname(__DIR__) .'/views/trajet/liste/liste-trajets.php');
+function listerTrajets() {
+    require_once(dirname(__DIR__) .'/views/trajet/liste-trajets.php');
 }
 
 function afficherFormulaireTrajet() {
-    require_once(dirname(__DIR__) . '/views/trajet/form/formulaire-trajet.php');
+    require_once(dirname(__DIR__) . '/views/trajet/form-trajet.php');
 }
 
 function creerTrajet() {
-    header('Location: index.php?controller=trajet&action=listeTrajets');
+    header("Location: index.php?controller=trajet&action=listerTrajets");
+    exit;
 }
 function demarrerTrajet() {
-    header('Location: index.php?controller=trajet&action=listeTrajets');
+    header('Location: index.php?controller=trajet&action=listerTrajets');
 }
 function terminerTrajet() {
-    header('Location: index.php?controller=trajet&action=listeTrajets');
+    header('Location: index.php?controller=trajet&action=listerTrajets');
 }
