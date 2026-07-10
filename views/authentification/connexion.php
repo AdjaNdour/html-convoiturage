@@ -30,7 +30,10 @@
                 </span>
 
             </a>
-            <form action="index.php?controller=trajet&action=listerTrajets" method="GET">
+            <form action="index.php" method="GET">
+                <input type="hidden" name="controller" value="trajet">
+                <input type="hidden" name="action" value="listerTrajets">
+
                 <button
                     type="submit"
                     class="text-sm text-danger transition hover:text-white">
@@ -72,8 +75,7 @@
 
         </div>
 
-        <form method="POST" action="index.php?controller=conducteur&action=dashboard"
-            class="space-y-4 rounded-2xl border border-asphalt-600 bg-asphalt-800 p-6">
+        <form class="space-y-4 rounded-2xl border border-asphalt-600 bg-asphalt-800 p-6">
 
             <div>
 
@@ -101,10 +103,18 @@
 
             </div>
 
-            <a href="conducteur-trajets.html"
-                class="block w-full rounded-lg bg-route py-2.5 text-center text-sm font-bold text-asphalt-900 transition hover:bg-route-600">
-                Se connecter
-            </a>
+            <form action="index.php" method="GET" class="space-y-4 rounded-2xl border border-asphalt-600 bg-asphalt-800 p-6">
+
+                <input type="hidden" name="controller" value="conducteur">
+                <input type="hidden" name="action" value="dashboard">
+
+                <button
+                    type="submit"
+                    class="block w-full rounded-lg bg-route py-2.5 text-center text-sm font-bold text-asphalt-900 transition hover:bg-route-600">
+                    Se connecter
+                </button>
+
+            </form>
 
             <p class="text-center text-sm text-ink-muted">
                 Pas encore de compte ?

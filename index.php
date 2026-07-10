@@ -1,8 +1,11 @@
 <?php
 
+ini_set('display_errors', 1);
+ini_set('display_startup_errors', 1);
+error_reporting(E_ALL);
+
 $controller = $_GET['controller'];
-// var_dump($controller);
-// die;
+
 switch ($controller) {
     case 'authentification':
         require_once(__DIR__ . '/controllers/authentification.controller.php');
@@ -15,6 +18,9 @@ switch ($controller) {
         break;
     case 'conducteur':
         require_once(__DIR__ . '/controllers/conducteur.controller.php');
+        break;
+    case 'voiture':
+        require_once(__DIR__ . '/controllers/voiture.controller.php');
         break;
     default:
         echo "Controller introuvable";

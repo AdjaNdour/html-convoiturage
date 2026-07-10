@@ -45,24 +45,9 @@
 
     <main class="max-w-5xl mx-auto px-5 py-8">
 
-        <nav class="flex items-center gap-6 mb-8 border-b border-asphalt-600 overflow-x-auto">
-
-            <a href="conducteur-voiture.html"
-                class="pb-3 text-sm font-semibold whitespace-nowrap border-b-2 border-transparent text-ink-muted">
-                1. Ma voiture
-            </a>
-
-            <a href="conducteur-trajet.html"
-                class="pb-3 text-sm font-semibold whitespace-nowrap border-b-2 border-route text-route">
-                2. Créer trajet
-            </a>
-
-            <a href="conducteur-trajets.html"
-                class="pb-3 text-sm font-semibold whitespace-nowrap border-b-2 border-transparent text-ink-muted">
-                3. Mes trajets
-            </a>
-
-        </nav>
+        <?php
+            require_once(dirname(__DIR__) . '/layout/nav-conducteur.php');
+        ?>
 
         <h1 class="font-display text-2xl font-bold mb-1">
             Publie un trajet

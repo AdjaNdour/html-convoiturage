@@ -24,6 +24,7 @@ function connexion(){
 function deconnexion(){
     require_once(dirname(__DIR__) .'/views/authentification/connexion.php');
 }
+
 function inscription(){
     require_once(dirname(__DIR__) .'/views/authentification/inscription.php');
 }

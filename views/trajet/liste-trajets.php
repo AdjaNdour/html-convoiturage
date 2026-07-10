@@ -11,65 +11,14 @@
 
 <body class="bg-asphalt font-body text-ink min-h-screen">
 
-    <header class="sticky top-0 z-10 border-b border-asphalt-600 bg-asphalt-900/95 backdrop-blur">
-
-        <div class="max-w-5xl mx-auto px-5 py-4 flex items-center justify-between">
-
-            <div class="flex items-center gap-2">
-                <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-route font-display font-bold text-asphalt-900">
-                    Y
-                </div>
-
-                <span class="font-display text-xl font-bold tracking-tight">
-                    Yoon
-                </span>
-            </div>
-
-            <div class="flex items-center gap-3">
-
-                <span class="hidden text-sm text-ink-muted sm:inline">
-                    kiki Ndour
-                </span>
-
-            <form action="index.php?controller=authentification&action=deconnexion" method="GET">
-                <button
-                    type="submit"
-                    class="text-sm text-danger transition hover:text-white">
-                    Déconnexion
-                </button>
-            </form>
-
-            </div>
-
-        </div>
-
-        <div class="route-divider"></div>
-
-    </header>
+    <?php
+        require_once(dirname(__DIR__) . '/layout/header.php');
+    ?>
 
     <main class="max-w-5xl mx-auto px-5 py-8">
 
-        <nav class="mb-8 flex items-center gap-6 overflow-x-auto border-b border-asphalt-600">
-
-            <a href="conducteur-voiture.html"
-                class="whitespace-nowrap border-b-2 border-transparent pb-3 text-sm font-semibold text-ink-muted">
-                1. Ma voiture
-            </a>
-
-            <a href="conducteur-trajet.html"
-                class="whitespace-nowrap border-b-2 border-transparent pb-3 text-sm font-semibold text-ink-muted">
-                2. Créer trajet
-            </a>
-
-            <a href="conducteur-trajets.html"
-                class="whitespace-nowrap border-b-2 border-route pb-3 text-sm font-semibold text-route">
-                3. Mes trajets
-            </a>
-
-        </nav>
-
         <h1 class="mb-1 font-display text-2xl font-bold">
-            Mes trajets
+             Trajets disponibles
         </h1>
 
         <p class="mb-6 text-ink-muted">
