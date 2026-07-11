@@ -234,9 +234,6 @@
   .mb-8 {
     margin-bottom: calc(var(--spacing) * 8);
   }
-  .mb-10 {
-    margin-bottom: calc(var(--spacing) * 10);
-  }
   .ml-1 {
     margin-left: var(--spacing);
   }
@@ -263,9 +260,6 @@
   }
   .w-9 {
     width: calc(var(--spacing) * 9);
-  }
-  .w-64 {
-    width: calc(var(--spacing) * 64);
   }
   .w-fit {
     width: fit-content;
@@ -382,23 +376,11 @@
       background-color: color-mix(in oklab, var(--color-asphalt-900) 95%, transparent);
     }
   }
-  .bg-blue-100 {
-    background-color: var(--color-blue-100);
-  }
-  .bg-danger {
-    background-color: var(--color-danger);
-  }
-  .bg-red-500 {
-    background-color: var(--color-red-500);
-  }
   .bg-route {
     background-color: var(--color-route);
   }
   .bg-teal {
     background-color: var(--color-teal);
-  }
-  .bg-white {
-    background-color: var(--color-white);
   }
   .p-1 {
     padding: var(--spacing);
@@ -432,9 +414,6 @@
   }
   .py-2\.5 {
     padding-block: calc(var(--spacing) * 2.5);
-  }
-  .py-3 {
-    padding-block: calc(var(--spacing) * 3);
   }
   .py-4 {
     padding-block: calc(var(--spacing) * 4);
@@ -510,12 +489,6 @@
   .text-asphalt-900 {
     color: var(--color-asphalt-900);
   }
-  .text-black {
-    color: var(--color-black);
-  }
-  .text-blue-600 {
-    color: var(--color-blue-600);
-  }
   .text-danger {
     color: var(--color-danger);
   }
@@ -565,16 +538,6 @@
     &:hover {
       @media (hover: hover) {
         background-color: var(--color-route-600);
-      }
-    }
-  }
-  .hover\:bg-white\/20 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: color-mix(in srgb, #fff 20%, transparent);
-        @supports (color: color-mix(in lab, red, red)) {
-          background-color: color-mix(in oklab, var(--color-white) 20%, transparent);
-        }
       }
     }
   }

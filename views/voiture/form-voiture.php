@@ -157,32 +157,26 @@
                     Mes véhicules
                 </p>
 
+                //foreach ici a faire 
+
                 <div class="flex items-center justify-between rounded-xl border border-asphalt-600 bg-asphalt-800 p-4">
-
                     <div>
-
                         <p class="font-semibold">
                             Toyota Corolla
                         </p>
-
                         <p class="font-mono text-xs text-ink-muted">
                             DK-2024-AB · Gris · 4 places
                         </p>
-
                     </div>
-
                     <span class="font-mono text-xs text-teal">
                         actif
                     </span>
-
                 </div>
 
+
             </div>
-
         </div>
-
     </main>
-
 </body>
 
 </html>

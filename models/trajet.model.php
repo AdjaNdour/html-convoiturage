@@ -11,7 +11,6 @@ $trajets = [
     ]
 ];
 
-
 function ajouterTrajet($trajet){
     global $trajets;
     $trajet['id'] = count($trajets) + 1;
@@ -23,7 +22,6 @@ function listerMesTrajets(){
     global $trajets;
     return $trajets;
 }
-
 
 function rechercherTrajetParId($id){
     global $trajets;

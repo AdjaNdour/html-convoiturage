@@ -12,9 +12,7 @@
                 </span>
             </div>
 
-
             </div>
-
         </div>
 
         <div class="route-divider"></div>

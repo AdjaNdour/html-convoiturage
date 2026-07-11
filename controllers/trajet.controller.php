@@ -44,6 +44,7 @@ function creerTrajet(){
     required('villeArrive', $arrive, $errors);
     required('date', $date, $errors);
     required('heure', $heure, $errors);
+    
     if (empty($errors)) {
         $newTrajet = [
             'id' => countTrajet() + 1,
@@ -53,6 +54,7 @@ function creerTrajet(){
             'heure' => $heure,
             'idVoiture' => 1
         ];
+
         ajouterTrajet($newTrajet);
         header("Location: index.php?controller=conducteur&action=dashboard");
         exit;
